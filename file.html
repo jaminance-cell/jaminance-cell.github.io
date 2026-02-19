@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .launch-btn {
+      padding: 20px 40px;
+      font-size: 22px;
+      font-weight: bold;
+      background: #000;
+      color: white;
+      border: 2px solid purple;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .launch-btn:hover {
+      background: purple;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Cloud Game Launcher</h1>
+  <button class="launch-btn" onclick="launchGame()">PLAY</button>
+</div>
+
+<script>
+  function launchGame() {
+    window.open("https://web.cloudmoonapp.com/run-site/index.html?userid=2024343539235688448&game=com.supercell.clashroyale&android_instance_id=eyJ1c2VySWQiOiIyMDI0MzQzNTM5MjM1Njg4NDQ4IiwiYW5kcm9pZE5hbWUiOiJiZHktMTAuNzMuMjkuMTE1IiwiYW5kcm9pZElwIjoiMTAuNzMuMjkuMTE1Iiwic3ZjIjoiIiwiY29vclVybCI6Imh0dHBzOi8vY29vcmRpbmF0b3ItZnVucGx1cy12YS5wcm9kLm5lbmx5LmNuIn0%3D&coor_url=https%3A%2F%2Fcoor-la.prod.cloudmoonapp.com&uuid=4976218156&quality=SD&token=eyJhbGciOiJIUzI1NiIsImtpZCI6InYyIiwidHlwIjoiSldUIn0.eyJpc3MiOiJORU5MWV9URUNITk9MT0dZIiwic3ViIjoie1wiZW1haWxcIjpcImphbWluYW5jZUB5bWFpbC5jb21cIn0iLCJleHAiOjE3NzQwNjgwODQsIm5iZiI6MTc3MTQ3NjA4NCwiaWF0IjoxNzcxNDc2MDg0LCJqdGkiOiI3NTM0MzM5In0.aoWld0j-bf7ftOmYASPipKlImqBHPkfN9HpQ3UuxdCs&email=jaminance%40ymail.com", "_blank", "noopener,noreferrer");
+  }
+  
+  // Remove title bar text to show "about:blank" in tabs
+  document.title = '';
+</script>
+
+</body>
+</html>
